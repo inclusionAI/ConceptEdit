@@ -24,8 +24,8 @@ image-editing datasets:
                           │
                           ▼
                 ┌────────────────────┐
-                │   2. Image Edit    │  Run FLUX with the
-                │      with FLUX     ├─▶  generated instruction
+                │   2. Image Edit    │  Run a generative model
+                │   (FLUX example)   ├─▶  with the generated instruction
                 └────────────────────┘
                           │
                           ▼
@@ -145,6 +145,14 @@ python -m pipeline.multi_eval_metric /path/to/output_multi/batch_0
 `multi_instruct_gen.py` can also consume a JSONL of object-storage image paths via
 `--jsonl` (one JSON object per line, with an `images` field). Use
 `--help` for the full list of flags.
+
+## Benchmark evaluation
+
+The `benchmark/` directory provides code for evaluating image-editing models on
+ConceptBench, including inference, VLM-judge evaluation, metric aggregation, and
+interactive visualization of evaluation reports. Please refer to
+[`benchmark/README.md`](benchmark/README.md) for benchmark data placement,
+inference and evaluation commands, metric definitions, and report visualization.
 
 ---
 
