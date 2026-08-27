@@ -6,8 +6,6 @@
 
 </div>
 
-Dataset is being uploaded.
-
 ---
 
 ## Image-Editing Concept Pipeline
