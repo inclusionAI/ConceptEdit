@@ -8,6 +8,10 @@
 
 ---
 
+## 🔥 News
+
+- **[2026.12]** 🎉 ConceptEdit-12M has surpassed **100K downloads** on Hugging Face.
+
 ## Image-Editing Concept Pipeline
 
 A 3-stage pipeline for generating large-scale, taxonomy-grounded
